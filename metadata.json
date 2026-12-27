@@ -1,0 +1,6 @@
+{
+  "name": "Student Enrollment System",
+  "description": "A simple, responsive static Student Enrollment Website built with HTML, CSS, and JavaScript using browser LocalStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
